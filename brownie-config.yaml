@@ -1,0 +1,14 @@
+dependencies:
+  - OpenZeppelin/openzeppelin-contracts@4.2.0
+compiler:
+  solc:
+    version: 0.8.30
+    remappings:
+      - "@openzeppelin=OpenZeppelin/openzeppelin-contracts@4.2.0"
+networks:
+  default: arbitrum-sepolia
+  arbitrum-sepolia:
+    host: https://arb-sepolia.g.alchemy.com/v2/6U4sY8Dh2UK8Mna29gNCz
+    chainid: 421614
+    verify: false
+dotenv: .env
